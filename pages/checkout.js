@@ -496,7 +496,6 @@ export default function CheckoutPage() {
 
     if (platform.isMetaInAppIOS) {
       setShowMetaModal(true);
-      return;
     }
 
     hasAppOpenedRef.current = false;

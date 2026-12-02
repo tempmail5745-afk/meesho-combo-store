@@ -1,10 +1,8 @@
 import Head from 'next/head';
 import Script from 'next/script';
 import { CartProvider } from '../lib/cartContext';
-import CloakGate from '../components/CloakGate';
 import '../styles/style.css';
 import '../styles/theme.css';
-import '../styles/SafePage.css';
 
 export default function App({ Component, pageProps }) {
   const pixelId = process.env.NEXT_PUBLIC_META_PIXEL_ID || '3697848340364773';
@@ -44,9 +42,7 @@ export default function App({ Component, pageProps }) {
         />
       </noscript>
 
-      <CloakGate>
-        <Component {...pageProps} />
-      </CloakGate>
+      <Component {...pageProps} />
     </CartProvider>
   );
 }

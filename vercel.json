@@ -9,18 +9,6 @@
       "destination": "/api/:path*"
     },
     {
-      "source": "/safe.html",
-      "destination": "/lp"
-    },
-    {
-      "source": "/lp",
-      "destination": "/lp"
-    },
-    {
-      "source": "/lp/:path*",
-      "destination": "/lp"
-    },
-    {
       "source": "/home.php",
       "destination": "/home"
     },
